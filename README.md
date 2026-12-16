@@ -88,13 +88,14 @@ Before: 1 pod.
 
 ![Before](images/10-before-one-pod.png)
 
-Change `replicas` in `health-check/deployment.yml` from `1` to `4` and commit.
+Change `replicas` in `health-check/deployment.yml` from `1` to `2` and commit.
 
 ![Replicas edit](images/11-deployment-replicas-edit.png)
 
 ArgoCD syncs automatically and the new pods appear.
 
-![After auto-sync](images/12-auto-sync-more-pods.png)
+<img width="1652" height="726" alt="Screenshot 2026-12-16 144810" src="https://github.com/user-attachments/assets/dc3df0b6-57a8-4146-b6d9-54bedeaa479b" />
+
 
 ## 8. Enable self-heal
 
@@ -124,8 +125,9 @@ Enable **Prune Resources** in the Sync Policy (or `argocd app set health-check-a
 ![service.yaml deleted in Git](images/15-service-yaml-deleted-in-git.png)
 
 After a few minutes ArgoCD removes the service from the cluster too.
+<img width="1645" height="591" alt="Screenshot 2026-12-16 145149" src="https://github.com/user-attachments/assets/2cb181c3-886b-486b-995d-d0d34518bebb" />
 
-![Service pruned](images/16-service-pruned.png)
+
 
 ## Summary
 
