@@ -114,11 +114,8 @@ kubectl -n health-check delete svc --all
 ```
 
 ArgoCD recreates the deleted service.
-
-
-
- ago<img width="1877" height="946" alt="Screenshot 2026-12-16 144745" src="https://github.com/user-attachments/assets/30a4b2a2-4ff9-47ff-896a-50e0524853fb" />
- Observe that the service was automatically created back few seconds
+<img width="1877" height="946" alt="Screenshot 2026-12-16 144745" src="https://github.com/user-attachments/assets/30a4b2a2-4ff9-47ff-896a-50e0524853fb" />
+ Observe that the service was automatically created back few seconds ago
 
 
 ## 10. Enable auto-prune and test it
