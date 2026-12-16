@@ -1,7 +1,6 @@
-# ArgoCD Custom Health Check 3 Sync Policies Following GitOps Practices
+# ArgoCD Custom Health Checks & Three Sync Policies Following Kubernetes-Native GitOps Practices 
 
-Lab covering a custom Lua health check in ArgoCD, plus automatic sync, self-heal and auto-prune.
-
+Challenge covering a custom Lua health check in ArgoCD, plus automatic sync, self-heal and auto-prune. 
 ## 1. Create the application
 
 | Field | Value |
