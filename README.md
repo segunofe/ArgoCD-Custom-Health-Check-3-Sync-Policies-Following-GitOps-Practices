@@ -1,0 +1,1 @@
+# ArgoCD-Custom-Health-Check-3-Sync-Policies-Following-GitOps-Practices
